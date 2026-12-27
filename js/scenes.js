@@ -107,8 +107,8 @@ async function autofillScene(stage, signal) {
   await sleep(500, signal);
   await press(button, signal);
   button.style.opacity = '0';
-  await fillField(name, 'Dev Example', signal);
-  await fillField(email, 'dev@example.com', signal, 60);
+  await fillField(name, 'John Doe', signal);
+  await fillField(email, 'john.doe@example.com', signal, 60);
   await fillField(current, '40,00,000', signal, 30);
   salaryNote.classList.add('is-in');
   await fillField(expected, '60,00,000', signal, 30);
@@ -140,8 +140,8 @@ async function draftScene(stage, signal) {
   stage.append(
     el('div', { class: 'sc-form-title', text: 'Apply: Senior Backend Engineer' }),
     el('div', { class: 'sc-grid' },
-      field('Full name', { value: 'Dev Example' }).wrap,
-      field('Email', { value: 'dev@example.com' }).wrap,
+      field('Full name', { value: 'John Doe' }).wrap,
+      field('Email', { value: 'john.doe@example.com' }).wrap,
       question.wrap),
     card);
 
