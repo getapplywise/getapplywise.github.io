@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>ApplyWise: job hunting is a second job. Let's make it smaller.</title>
+  <meta name="description" content="ApplyWise fills job applications for you, tells you which jobs are worth applying to, and remembers every answer you've given. Your data stays on your computer.">
+  <meta name="theme-color" content="#f7f1e8">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+
+  <!-- Link previews on Twitter/X, LinkedIn and WhatsApp. og:image must be an absolute URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ApplyWise: job hunting is a second job. Let's make it smaller.">
+  <meta property="og:description" content="Fills job applications for you, tells you which jobs are worth it, and remembers every answer.">
+  <meta property="og:url" content="https://getapplywise.github.io/">
+  <meta property="og:image" content="https://getapplywise.github.io/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/story.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#top">
+        <img src="icon.svg" alt="" width="30" height="30">
+        <span>ApplyWise</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#private-ai">Private AI</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn-small" href="#early-access" data-form-link>Get early access</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <a class="hero-badge" href="#private-ai"><span class="dot" aria-hidden="true"></span>Private AI that runs on your laptop <span aria-hidden="true">→</span></a>
+          <p class="eyebrow">Chrome extension · Free early access</p>
+          <h1 id="hero-title">Job hunting is a second job. <span class="accent-phrase">Let's make it smaller.</span></h1>
+          <p class="lead">ApplyWise fills job applications for you, tells you which jobs are worth applying to,
+            and remembers every answer you've given.</p>
+          <div class="cta-row">
+            <a class="btn" href="#early-access" data-form-link>Get early access</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="fine">Works in Chrome, Edge and Brave · Your data stays on your computer</p>
+        </div>
+
+        <!-- Decorative loop (form filling itself, score dial). Hidden from screen readers. -->
+        <div class="hero-visual" aria-hidden="true" data-hero>
+          <div class="mock-card mock-form">
+            <p class="mock-title">Apply: Senior Backend Engineer</p>
+            <div class="mock-field">Full name<b data-hero-field="Dev Example"></b></div>
+            <div class="mock-field">Current CTC (₹)<b data-hero-field="40,00,000"></b></div>
+            <div class="mock-field">Notice period<b data-hero-field="30 days"></b></div>
+            <div class="mock-field">Company 2<b data-hero-field="Globex"></b></div>
+            <div class="mock-toast" data-hero-toast>✓ Filled 11 fields</div>
+          </div>
+          <div class="mock-card mock-score">
+            <svg class="dial" viewBox="0 0 120 70">
+              <path class="dial-track" d="M10 62a50 50 0 0 1 100 0"/>
+              <path class="dial-value" d="M10 62a50 50 0 0 1 100 0" pathLength="100" data-hero-dial/>
+            </svg>
+            <div class="dial-num" data-hero-score>0</div>
+            <div class="dial-verdict">Apply</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Private AI ============ -->
+    <section class="section" id="private-ai" aria-labelledby="private-ai-title">
+      <div class="container private-ai">
+        <div data-reveal>
+          <p class="eyebrow">Private AI</p>
+          <h2 id="private-ai-title">AI that never leaves your laptop</h2>
+          <p class="private-ai-lead">Most AI tools send your resume to someone else's server. ApplyWise can run its AI on your own
+            computer with a free model, so your details stay with you.</p>
+          <ul class="ai-points">
+            <li><strong>Free</strong><span>No AI subscription needed.</span></li>
+            <li><strong>Private</strong><span>Your resume never uploads.</span></li>
+            <li><strong>Works offline</strong><span>Drafts answers even with the Wi-Fi off.</span></li>
+          </ul>
+        </div>
+
+        <!-- Decorative: a draft made by the local model. -->
+        <div class="ai-visual" aria-hidden="true" data-reveal>
+          <div class="ai-card">
+            <div class="ai-card-head">
+              <span>Why do you want to join Acme?</span>
+              <span class="ai-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 4.2-2.5M12 20h.01M19 13a10 10 0 0 0-2.2-1.6M2 8.8a15 15 0 0 1 4.6-2.6M22 8.8A15 15 0 0 0 10.7 5"/></svg>Local AI · offline</span>
+            </div>
+            <p class="ai-draft">I've spent two years building payment services at Initech, including a Kafka migration that cut
+              checkout latency by 30%. Acme's payment work is the same problem at a bigger scale.</p>
+            <div class="ai-card-foot"><span>Running on this laptop</span><span class="ai-fill">Fill</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Scroll story ============ -->
+    <section class="section section-soft" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">See it fill a real application</h2>
+          <p>Scroll to watch ApplyWise work, one step at a time.</p>
+        </div>
+
+        <div class="story" data-story>
+          <ol class="story-steps">
+            <li class="story-step" data-story-step>
+              <p class="step-count">Step 1 of 5</p>
+              <h3>Know if a job is worth it</h3>
+              <p>Open any job post and ApplyWise scores it out of 100, with the reasons: your skills, experience,
+                location and pay, against what the job asks for.</p>
+            </li>
+            <li class="story-step" data-story-step>
+              <p class="step-count">Step 2 of 5</p>
+              <h3>Fill the whole form in one click</h3>
+              <p>Name, contact details, salary, notice period, past companies, dropdowns and your resume. It even
+                knows if the salary box wants 40 LPA or 40,00,000.</p>
+            </li>
+            <li class="story-step" data-story-step>
+              <p class="step-count">Step 3 of 5</p>
+              <h3>Get help with new questions</h3>
+              <p>For questions like "Why do you want to join us?", AI writes a first draft from your resume and the
+                job post. You edit it and decide what goes in. It can run on your own laptop, so your details never leave it.</p>
+            </li>
+            <li class="story-step" data-story-step>
+              <p class="step-count">Step 4 of 5</p>
+              <h3>It learns as you apply</h3>
+              <p>Change an answer on a form and ApplyWise asks whether to remember the new one, so the next form
+                gets it right.</p>
+            </li>
+            <li class="story-step" data-story-step>
+              <p class="step-count">Step 5 of 5</p>
+              <h3>Every application in one place</h3>
+              <p>Status, score and dates for every job you've applied to, and a warning before you apply to the
+                same role twice.</p>
+            </li>
+          </ol>
+
+          <div class="story-sticky">
+            <div class="browser">
+              <div class="browser-bar">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="url" data-story-url></span>
+                <button type="button" class="replay" data-story-replay>Replay</button>
+              </div>
+              <div class="stage-fit" data-story-fit>
+                <div class="stage" data-story-stage aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="story-progress" aria-hidden="true" data-story-progress></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Features ============ -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title">Everything that slows you down, handled</h2>
+        </div>
+        <ul class="features">
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+            <h3>Fills the whole form</h3>
+            <p>Text boxes, dropdowns, yes/no buttons, resume upload, and repeated sections like Company 1 and
+              Company 2. Even inside pop-ups.</p>
+          </li>
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></svg></span>
+            <h3>Apply or skip score</h3>
+            <p>On LinkedIn, Naukri, Indeed, Workday, Greenhouse, Lever, Ashby and Glassdoor job pages.</p>
+          </li>
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <h3>Remembers every answer</h3>
+            <p>Answer a question once and it's filled next time, even when a site words it differently.</p>
+          </li>
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span>
+            <h3>Drafts new answers</h3>
+            <p>Built from your resume and the job post, in plain language. Nothing is sent until you press Submit.</p>
+          </li>
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5h10M7 9h10M7 5c5 0 5 8 0 8l7 6"/></svg></span>
+            <h3>Gets salary right</h3>
+            <p>Knows whether a box wants lakhs, rupees or a monthly amount, and fills it correctly.</p>
+          </li>
+          <li class="feature" data-reveal>
+            <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></span>
+            <h3>Tracks your applications</h3>
+            <p>See every job, its status and score, and get a heads-up before applying twice.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Privacy ============ -->
+    <section class="section section-soft" id="privacy" aria-labelledby="privacy-title">
+      <div class="container privacy">
+        <div class="section-head left" data-reveal>
+          <p class="eyebrow">Privacy</p>
+          <h2 id="privacy-title">Your details stay with you</h2>
+          <p>Your profile and answers are saved in your own browser. There's no ApplyWise account and no server
+            holding your data.</p>
+        </div>
+        <ul class="checks" data-reveal>
+          <li><strong>You always press Submit.</strong> ApplyWise fills; you check and send.</li>
+          <li><strong>AI can run offline.</strong> Use a free model on your own laptop, so nothing leaves it.</li>
+          <li><strong>No passwords or ID numbers.</strong> It never saves passwords, OTPs, Aadhaar, PAN or bank details.</li>
+          <li><strong>Your own backup.</strong> Keep a copy of everything in a folder you choose.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Early access ============ -->
+    <section class="section" id="early-access" aria-labelledby="access-title">
+      <div class="container">
+        <div class="access-card" data-reveal>
+          <h2 id="access-title">Want to try it first?</h2>
+          <p>We're letting a small group of job seekers in first. Tell us about your search and what would make
+            ApplyWise worth paying for.</p>
+          <a class="btn" href="#early-access" data-form-link>Get early access</a>
+          <p class="fine" data-form-note>Takes 1 minute. We'll only email you about ApplyWise.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section-soft faq" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <h2 id="faq-title" data-reveal>Questions</h2>
+        <details data-reveal>
+          <summary>Does it submit applications for me?</summary>
+          <p>No. It fills the form and suggests answers; you review and press Submit yourself.</p>
+        </details>
+        <details data-reveal>
+          <summary>Which sites does it work on?</summary>
+          <p>Filling works on most application forms. The apply-or-skip score shows on LinkedIn, Naukri, Indeed,
+            Workday, Greenhouse, Lever, Ashby and Glassdoor.</p>
+        </details>
+        <details data-reveal>
+          <summary>Do I need to pay for the AI?</summary>
+          <p>No. It can use a free model that runs on your own computer. Using an online model with your own key is optional.</p>
+        </details>
+        <details data-reveal>
+          <summary>Is my data safe?</summary>
+          <p>Your details are stored in your browser, not on our servers. ApplyWise never saves passwords, OTPs or ID numbers.</p>
+        </details>
+        <details data-reveal>
+          <summary>Will it cost money later?</summary>
+          <p>The basics will stay free. We're working out what a paid plan should include, and the sign-up form asks you exactly that.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span class="brand small"><img src="icon.svg" alt="" width="22" height="22"> ApplyWise</span>
+      <span class="fine">Made for job seekers · © <span data-year>2026</span></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+// ApplyWise site - settings you may need to change. Nothing else in the site needs editing for these.
+
+export const CONFIG = Object.freeze({
+  // Google Form for early access. Leave empty until the form exists: buttons then scroll to the
+  // early-access section and show "The sign-up form opens soon."
+  formUrl: '',
+});
