@@ -1,0 +1,194 @@
+/* ApplyWise site - setup guide page (setup/index.html). Uses the shared tokens only. */
+
+/* ---------- intro ---------- */
+.setup-hero { padding: clamp(48px, 8vw, 88px) 0 24px; }
+.setup-hero h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); }
+.setup-hero .lead { max-width: 560px; margin-top: 18px; color: var(--muted); font-size: 1.12rem; }
+
+.step-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: idx;
+}
+.step-index li { counter-increment: idx; }
+.step-index a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+.step-index a::before {
+  content: counter(idx);
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--accent-ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.step-index a:hover { border-color: var(--line-strong); color: var(--ink); }
+
+.optional {
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--tint);
+  color: var(--accent-ink);
+  font-family: var(--font);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+.step-index .optional { margin-left: 0; }
+
+/* ---------- steps ---------- */
+.steps { padding-bottom: clamp(56px, 8vw, 96px); }
+
+.step {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 20px;
+  padding: 40px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 80px;
+}
+.step:first-child { border-top: 0; }
+
+.step-num {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.step-body h2 { font-size: clamp(1.4rem, 2.6vw, 1.8rem); }
+.step-body > p { margin-top: 12px; color: var(--ink-2); }
+.step-body > p.fine { color: var(--muted); }
+
+.install-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+
+kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--surface);
+  font: 600 0.85em var(--font);
+}
+
+/* ---------- screenshots ---------- */
+.shot {
+  margin: 22px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.shot > img { display: block; width: 100%; height: auto; }
+.shot figcaption { padding: 10px 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+
+/* Step 1: a drawn Chrome toolbar, since the real one can't be screenshotted. */
+.tm-bar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--bg-soft); border-bottom: 1px solid var(--line); }
+.tm-dots { display: flex; gap: 6px; }
+.tm-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-strong); }
+.tm-url {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tm-icons { display: flex; align-items: center; gap: 10px; }
+.tm-pinned { border-radius: 6px; box-shadow: 0 0 0 3px var(--tint); }
+.tm-puzzle { font-size: 1.1rem; }
+.tm-menu {
+  width: min(260px, 100% - 28px);
+  margin: 12px 14px 16px auto;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.tm-menu-title { color: var(--muted); font-size: 0.8rem; font-weight: 600; }
+.tm-item { display: flex; align-items: center; gap: 8px; margin-top: 8px; color: var(--ink); font-size: 0.92rem; }
+.tm-pin { margin-left: auto; }
+
+/* ---------- Windows / Mac commands ---------- */
+.os-tabs { margin-top: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.os-tablist { display: flex; gap: 4px; padding: 6px; border-bottom: 1px solid var(--line); }
+.os-tablist button {
+  padding: 7px 16px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.os-tablist button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+
+.cmd-steps { margin: 0; padding: 16px 20px 18px 40px; color: var(--ink-2); }
+.cmd-steps li + li { margin-top: 14px; }
+
+.cmd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  padding: 8px 8px 8px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--ink);
+}
+.cmd code {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  color: var(--bg);
+  font: 0.9rem ui-monospace, SFMono-Regular, Consolas, monospace;
+  white-space: nowrap;
+}
+.cmd button {
+  flex: none;
+  padding: 5px 12px;
+  border: 1px solid rgb(247 241 232 / 30%);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--bg);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.cmd button:hover { background: rgb(247 241 232 / 12%); }
+
+@media (max-width: 600px) {
+  .step { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .step-num { width: 36px; height: 36px; }
+  .cmd-steps { padding-left: 32px; padding-right: 14px; }
+}

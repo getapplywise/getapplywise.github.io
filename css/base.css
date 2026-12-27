@@ -85,6 +85,7 @@ a { color: inherit; }
 .btn-small { min-height: 40px; padding: 0 18px; font-size: 0.93rem; }
 
 /* ---------- accessibility ---------- */
+[hidden] { display: none !important; } /* keeps hidden elements hidden even when a class sets display */
 :focus-visible { outline: 3px solid var(--accent-fill); outline-offset: 3px; border-radius: 6px; }
 
 .skip-link {
