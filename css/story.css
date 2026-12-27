@@ -86,7 +86,8 @@
 
 /* Small screens: the browser sticks to the top and the steps scroll beneath it. */
 @media (max-width: 900px) {
-  .story { grid-template-columns: 1fr; gap: 0; }
+  /* minmax(0, 1fr), not 1fr: a plain 1fr column grows to fit the long demo URL and the page scrolls sideways on phones. */
+  .story { grid-template-columns: minmax(0, 1fr); gap: 0; }
   /* Full-width backing so step text scrolling underneath never peeks out; only the browser is capped. */
   .story-sticky { top: 68px; z-index: 5; order: -1; margin-inline: -24px; padding: 12px 24px; background: var(--bg-soft); }
   .story-sticky .browser { max-width: 560px; margin-inline: auto; }
