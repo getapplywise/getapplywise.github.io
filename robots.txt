@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://getapplywise.github.io/sitemap.xml
