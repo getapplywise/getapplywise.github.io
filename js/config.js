@@ -3,5 +3,5 @@
 export const CONFIG = Object.freeze({
   // Google Form for early access. Leave empty until the form exists: buttons then scroll to the
   // early-access section and show "The sign-up form opens soon."
-  formUrl: '',
+  formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSeRSjvPZu9L_jnN_mRHAs5QiLyhyc_ME1xv0pHlKKstNffDiA/viewform',
 });
