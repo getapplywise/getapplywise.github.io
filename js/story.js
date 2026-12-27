@@ -2,7 +2,7 @@
 // plays that step's scene in the sticky browser, and scales the stage to fit.
 
 import { el, isAbort } from './dom.js';
-import { SCENES, STAGE_SIZE } from './scenes.js';
+import { SCENES, STAGE_SIZE } from './scenes.js?v=5';
 
 /** Sets up the story inside `root` ([data-story]). */
 export function initStory(root) {

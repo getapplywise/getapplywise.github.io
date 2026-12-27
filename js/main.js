@@ -3,7 +3,7 @@
 import { CONFIG } from './config.js';
 import { initHero } from './hero.js';
 import { initReveal } from './reveal.js';
-import { initStory } from './story.js';
+import { initStory } from './story.js?v=5';
 
 /** Points every "Get early access" link at the sign-up form, once it exists. */
 function initFormLinks() {

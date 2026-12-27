@@ -1,0 +1,10 @@
+/* ApplyWise site - privacy policy and other plain text pages. */
+.legal { max-width: 720px; padding-top: clamp(40px, 7vw, 80px); padding-bottom: clamp(56px, 8vw, 96px); }
+.legal h1 { font-size: clamp(2rem, 4.6vw, 3rem); }
+.legal .updated { color: var(--muted); margin-top: 8px; }
+.legal section { margin-top: 36px; }
+.legal h2 { font-size: 1.35rem; margin-bottom: 10px; }
+.legal p, .legal li { color: var(--ink-2); line-height: 1.65; }
+.legal p + p { margin-top: 12px; }
+.legal ul { padding-left: 1.2em; display: grid; gap: 8px; margin-top: 8px; }
+.legal a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 3px; }

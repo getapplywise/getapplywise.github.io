@@ -226,9 +226,9 @@ async function trackerScene(stage, signal) {
 
 /** In story order; must match the steps in index.html. */
 export const SCENES = Object.freeze([
-  { id: 'score', url: 'jobs.lever.co/acme-payments/senior-backend-engineer', run: scoreScene },
   { id: 'autofill', url: 'acme-payments.myworkdayjobs.com/apply', run: autofillScene },
-  { id: 'draft', url: 'acme-payments.myworkdayjobs.com/apply', run: draftScene },
   { id: 'learn', url: 'globex.greenhouse.io/apply', run: learnScene },
+  { id: 'draft', url: 'acme-payments.myworkdayjobs.com/apply', run: draftScene },
+  { id: 'score', url: 'jobs.lever.co/acme-payments/senior-backend-engineer', run: scoreScene },
   { id: 'tracker', url: 'ApplyWise · Tracker', run: trackerScene },
 ]);

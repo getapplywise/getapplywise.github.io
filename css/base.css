@@ -58,6 +58,7 @@ a { color: inherit; }
 }
 
 .fine { color: var(--muted); font-size: 0.9rem; }
+.fine a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- buttons ---------- */
 .btn {
